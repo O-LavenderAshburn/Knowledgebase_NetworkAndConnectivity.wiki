@@ -5,11 +5,6 @@ The Internet is a global network enabling communication, information exchange, a
 
 ### The Internet Protocol Stack
 
-1. Application Layer - 
-2. Transport Layer - 
-3. Network Layer - 
-4. Link Layer - .
-
 | Layer               | Description                                               |
 |---------------------|-----------------------------------------------------------|
 | **Application Layer** | User-facing applications operate using common protocols HTTP, HTTPS, FTP, DNS, SMTP. |
