@@ -30,3 +30,7 @@ The Internet is a global network enabling communication, information exchange, a
 - Interior Gateway Protocol - (IGP), A type of routing protocol used within a single autonomous system (AS).
 - Exterior Gateway Protocol - (EGP), A type of routing protocol used to exchange routing information between different autonomous systems (ASes) on the Internet or large-scale networks.
 
+### Autonomous Systems
+
+### Certificate Authorities
+
