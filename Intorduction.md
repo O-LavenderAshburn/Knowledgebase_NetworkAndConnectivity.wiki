@@ -5,10 +5,18 @@ The Internet is a global network enabling communication, information exchange, a
 
 ### The Internet Protocol Stack
 
-1. Application Layer - User-facing applications operate using common protocols HTTP, HTTPS, FTP, DNS, SMTP.
-2. Transport Layer - Reliable data transmission between processes usin protocols such as TCP, UDP, QUIC.
-3. Network Layer - Addressing and routing of datagrams across networks - IP Internter Protocol.
-4. Link Layer - Physical connection between devices (e.g., Ethernet, Wi-Fi).
+1. Application Layer - 
+2. Transport Layer - 
+3. Network Layer - 
+4. Link Layer - .
+
+| Layer               | Description                                               |
+|---------------------|-----------------------------------------------------------|
+| **Application Layer** | User-facing applications operate using common protocols HTTP, HTTPS, FTP, DNS, SMTP. |
+| Transport Layer     | Reliable data transmission between processes using protocols such as TCP, UDP, QUIC. |
+| Network Layer       |Addressing and routing of datagrams across networks - IP Internter Protocol.     |
+|  Link Layer         | Physical connection between devices (e.g., Ethernet, Wi-Fi).      |
+
 
 ###  Application Layer Protocols
 - HTTP - (HyperText Transfer Protocol) A protocol used for transmitting web pages and other data over the Internet. 
