@@ -11,6 +11,8 @@ The Internet is a global network enabling communication, information exchange, a
 | Transport Layer     | Reliable data transmission between processes using protocols such as TCP, UDP, QUIC. |
 | Network Layer       |Addressing and routing of datagrams across networks - IP Internter Protocol.     |
 |  Link Layer         | Physical connection between devices (e.g., Ethernet, Wi-Fi).      |
+|  Pyhsical Medium       | Copper, Fiber, Wireless, etc.      |
+
 
 
 ###  Application Layer Protocols
