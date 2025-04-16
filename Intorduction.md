@@ -38,4 +38,5 @@ The Internet is a global network enabling communication, information exchange, a
 ### Autonomous Systems
 
 ### Certificate Authorities
+Certificate Authorities are trusted organizations that issue digital certificates. These certificates are used to verify the identity of websites, companies, and individuals online.
 
