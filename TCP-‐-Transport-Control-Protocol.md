@@ -39,8 +39,12 @@ Connection Established
 |                                 Data                              |
 |                                (0-31)                             |
 ---------------------------------------------------------------------
-
 ```
+
+1. **Source port**:  Identifies the port number on the sender's device.
+2. **Destination port**:  Identifies the port number on the receivening device.
+3.  **Sequence Number**:  If not initial sequence number (SYN Flag is set), then the accumulated sequence number of the first data byte of this segment for the current session.
+4. **Acknowlegment Number**: If the ACK flag is set, this value tells the sender which byte is expected next.
 ## TCP Congestion control 
 Are algorithms within TCP to control congestion over the internet.
 
