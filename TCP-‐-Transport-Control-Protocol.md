@@ -42,10 +42,29 @@ Connection Established
 ```
 
 1. **Source port**:  Identifies the port number on the sender's device.
+
 2. **Destination port**:  Identifies the port number on the receivening device.
-3.  **Sequence Number**:  If not initial sequence number (SYN Flag is set), then the accumulated sequence number of the first data byte of this segment for the current session.
+
+3. **Sequence Number**:  If not initial sequence number (SYN Flag is set), then the accumulated sequence number of the first data byte of this segment for the current session.
+
 4. **Acknowlegment Number**: If the ACK flag is set, this value tells the sender which byte is expected next.
-## TCP Congestion control 
+
+5. **Data Offset**: Specifies the length of the TCP header in 32-bit words.
+
+6. **Reserved**: Reserved for future use.
+
+7. **Flags**: Determine behaviour.
+
+8. **Window Size**: Specifies the size of the receive window. 
+
+9. **Checksum**: Used to verify integrity of header and data. Ensures the segment wasn’t corrupted in transit.
+
+10. **Urgent Pointer**: Points to the end of urgent data if the URG flag is set.
+
+11. **Data**: Contains the payload (e.g., part of an HTTP request/response).
+
+## TCP Congestion control
 Are algorithms within TCP to control congestion over the internet.
+
 
 ## TCP Slow Start 
