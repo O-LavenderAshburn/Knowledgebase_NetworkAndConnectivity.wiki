@@ -1,10 +1,46 @@
 
-TCP (Transmission Control Protocol) is a connection-oriented protocol used in the transport layer of the OSI and TCP/IP models which provides reliable, ordered, and error-checked delivery of data between applications.
+TCP (Transmission Control Protocol) is a connection-oriented protocol used in the transport layer of the OSI and TCP/IP models which provides reliable, ordered, and error-checked delivery of data between applications. TCP 3-way handshake is used to establish a reliable connection between a client and server.
+### TCP 3-Way Handshake
+
+```text
+Client                                               Server
+  |                                                    |
+  | ----------- SYN (Seq = x) ------------------------>|
+  |                                                    |
+  |<--------- SYN-ACK (Seq = y, Ack = x + 1) ----------|
+  |                                                    |
+  | ----------- ACK (Ack = y + 1) -------------------->|
+  |                                                    |
+Connection Established
+```
 
 
+## Packet Structure
 
+```text
+                              Packet Bits
 
+0                                15|16                              31
+|__________________________________|________________________________|
+|      Source Port (0-15)          |    Destination Port (16-31)    |
+|-------------------------------------------------------------------|
+|                            Sequence Number                        |
+|                                (0-31)                             |
+|-------------------------------------------------------------------|
+|                         Acknowlegment Number                      |
+|                                (0-31)                             |
+|-------------------------------------------------------------------|
+|Data    | Resvd |N|C|E|U|A|P|R|S|F|                                |
+| Offset |       |S|W|C|R|C|S|S|Y|I|         Window Size            |
+|  (0-4) | (4-7) | |R|E|G|K|H|T|N|N|           (16-31)              |
+|-------------------------------------------------------------------|
+|         Checkusm (0-15)          |      Urgent Pointers (16-31)   |
+--------------------------------------------------------------------|
+|                                 Data                              |
+|                                (0-31)                             |
+---------------------------------------------------------------------
 
+```
 ## TCP Congestion control 
 Are algorithms within TCP to control congestion over the internet.
 
